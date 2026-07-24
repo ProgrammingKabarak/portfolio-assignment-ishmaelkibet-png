@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ishmael Kibet — Software Engineering Student</title>
+<meta name="description" content="Portfolio of Ishmael Kibet, Software Engineering Student — projects, skills, and contact.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="top">
+  <div class="nav-inner">
+    <a href="#top" class="nav-logo">ik<span class="cursor">_</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home"><span class="nav-path">~/</span>home</a>
+      <a href="#about"><span class="nav-path">~/</span>about</a>
+      <a href="#skills"><span class="nav-path">~/</span>skills</a>
+      <a href="#projects"><span class="nav-path">~/</span>projects</a>
+      <a href="#achievements"><span class="nav-path">~/</span>achievements</a>
+      <a href="#contact"><span class="nav-path">~/</span>contact</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ============ HOME / HERO ============ -->
+<section class="hero" id="home">
+  <div class="hero-grid"></div>
+  <div class="hero-inner">
+    <div class="terminal" role="img" aria-label="Terminal window introducing Ishmael Kibet">
+      <div class="terminal-bar">
+        <span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span>
+        <span class="terminal-title">guest@portfolio: ~</span>
+      </div>
+      <div class="terminal-body">
+        <p class="line"><span class="prompt">$</span> whoami</p>
+        <p class="line output" id="typedName"></p>
+        <p class="line"><span class="prompt">$</span> cat role.txt</p>
+        <p class="line output" id="typedRole"></p>
+        <p class="line"><span class="prompt">$</span> <span class="blink-cursor">▌</span></p>
+      </div>
+    </div>
+
+    <div class="hero-photo">
+      <div class="avatar" aria-label="Profile avatar for Ishmael Kibet">
+        <span>IK</span>
+      </div>
+      <!--
+        PHOTO SWAP GUIDE:
+        Replace the .avatar div above with:
+        <img src="assets/profile.jpg" alt="Ishmael Kibet" class="avatar-img">
+        and drop your real headshot into the /assets folder as profile.jpg
+      -->
+    </div>
+
+    <h1 class="hero-name">Ishmael Kibet</h1>
+    <p class="hero-title">Software Engineering Student</p>
+    <p class="hero-welcome">
+      Welcome — I build clean, functional interfaces and I'm currently deepening my
+      skills in front-end development. This site is my capstone project for the
+      Markup and Scripting course, and a live look at where I'm at right now.
+    </p>
+    <div class="hero-actions">
+      <a href="#projects" class="btn btn-primary">View Projects</a>
+      <a href="#contact" class="btn btn-ghost">Get In Touch</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="section" id="about">
+  <div class="section-inner">
+    <p class="eyebrow">~/about</p>
+    <h2 class="section-title">A little about me</h2>
+    <p class="section-text">
+      I'm Ishmael, a Software Engineering student who enjoys turning ideas into
+      working products — from small scripts to full front-end builds. I care about
+      writing code that's easy to read and interfaces that are easy to use. Outside
+      of coursework, I'm usually experimenting with a new tool, framework, or side
+      project to sharpen what I know.
+      <br><br>
+      <em>— Edit this paragraph with your real story: how you got into tech, what
+      you're currently learning, and what kind of work excites you.</em>
+    </p>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section class="section section-alt" id="skills">
+  <div class="section-inner">
+    <p class="eyebrow">~/skills</p>
+    <h2 class="section-title">Technical Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-card"><span class="skill-tag">HTML5</span><div class="skill-bar"><div class="skill-fill" style="--level:90%"></div></div></div>
+      <div class="skill-card"><span class="skill-tag">CSS3</span><div class="skill-bar"><div class="skill-fill" style="--level:85%"></div></div></div>
+      <div class="skill-card"><span class="skill-tag">JavaScript</span><div class="skill-bar"><div class="skill-fill" style="--level:75%"></div></div></div>
+      <div class="skill-card"><span class="skill-tag">Git &amp; GitHub</span><div class="skill-bar"><div class="skill-fill" style="--level:80%"></div></div></div>
+      <div class="skill-card"><span class="skill-tag">Python</span><div class="skill-bar"><div class="skill-fill" style="--level:70%"></div></div></div>
+      <div class="skill-card"><span class="skill-tag">Responsive Design</span><div class="skill-bar"><div class="skill-fill" style="--level:80%"></div></div></div>
+    </div>
+    <p class="section-note">Edit skill names and the <code>--level</code> percentages in index.html to match your real proficiency.</p>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section class="section" id="projects">
+  <div class="section-inner">
+    <p class="eyebrow">~/projects</p>
+    <h2 class="section-title">Featured Projects</h2>
+    <div class="projects-grid">
+
+      <article class="project-card">
+        <div class="project-head">
+          <span class="project-index">01</span>
+          <h3>Project Name One</h3>
+        </div>
+        <p>A short description of what this project does, the problem it solves,
+        and the role you played in building it.</p>
+        <div class="project-tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+        <div class="project-links">
+          <a href="#" target="_blank" rel="noopener">Live Demo →</a>
+          <a href="#" target="_blank" rel="noopener">Source Code →</a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-head">
+          <span class="project-index">02</span>
+          <h3>Project Name Two</h3>
+        </div>
+        <p>A short description of what this project does, the problem it solves,
+        and the role you played in building it.</p>
+        <div class="project-tags"><span>React</span><span>API</span></div>
+        <div class="project-links">
+          <a href="#" target="_blank" rel="noopener">Live Demo →</a>
+          <a href="#" target="_blank" rel="noopener">Source Code →</a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-head">
+          <span class="project-index">03</span>
+          <h3>Project Name Three</h3>
+        </div>
+        <p>A short description of what this project does, the problem it solves,
+        and the role you played in building it.</p>
+        <div class="project-tags"><span>Python</span><span>Automation</span></div>
+        <div class="project-links">
+          <a href="#" target="_blank" rel="noopener">Live Demo →</a>
+          <a href="#" target="_blank" rel="noopener">Source Code →</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ ACHIEVEMENTS ============ -->
+<section class="section section-alt" id="achievements">
+  <div class="section-inner">
+    <p class="eyebrow">~/achievements</p>
+    <h2 class="section-title">Achievements &amp; Certifications</h2>
+    <ul class="achievements-list">
+      <li>
+        <span class="ach-year">2026</span>
+        <span class="ach-text">Completed Markup and Scripting course capstone project — <em>edit with real detail</em></span>
+      </li>
+      <li>
+        <span class="ach-year">2025</span>
+        <span class="ach-text">Placeholder certification or award — replace with something real</span>
+      </li>
+      <li>
+        <span class="ach-year">2025</span>
+        <span class="ach-text">Placeholder hackathon, competition, or recognition — replace with something real</span>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section" id="contact">
+  <div class="section-inner">
+    <p class="eyebrow">~/contact</p>
+    <h2 class="section-title">Get In Touch</h2>
+    <p class="section-text">Have a project in mind, or just want to connect? Reach out below.</p>
+
+    <form class="contact-form" id="contactForm">
+      <div class="form-row">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required placeholder="Your name">
+      </div>
+      <div class="form-row">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required placeholder="you@example.com">
+      </div>
+      <div class="form-row">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required placeholder="Say hello..."></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary">Send Message</button>
+      <p class="form-status" id="formStatus" aria-live="polite"></p>
+    </form>
+
+    <div class="contact-links">
+      <a href="mailto:ishmael.kibet@example.com">ishmael.kibet@example.com</a>
+      <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>&copy; <span id="year"></span> Ishmael Kibet. Built with HTML5, CSS3 &amp; JavaScript.</p>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
+<script src="js/script.js"></script>
+</body>
+</html>
